@@ -6,7 +6,7 @@ RUN npm ci
 COPY . .
 RUN npm run build
 
-# One-off jobs: `prisma migrate deploy` needs the Prisma CLI, which the API image leaves out.
+# One-off job. Needs the schema, migrations and Prisma configuration, which the API image leaves out.
 FROM build AS migrate
 USER node
 CMD ["npx", "prisma", "migrate", "deploy"]

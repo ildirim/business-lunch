@@ -79,7 +79,7 @@ The brief left these open. Each can be changed in the place named.
 | One active subscription per user; no queued renewals | `subscriptions.service.ts` and a partial index |
 | One lunch a day unless the plan says otherwise; the total cap is optional | Plan fields |
 | A subscription starts at once and ends on the same day of a later month (31 January + 1 month = 28 or 29 February) | `addMonths` |
-| One timezone for the whole platform, UTC by default | `BUSINESS_TIMEZONE` |
+| One timezone for the whole platform; `.env.example` sets Asia/Baku | `BUSINESS_TIMEZONE` |
 | No default currency: each plan and menu names its own | Data |
 | The code is for one chosen menu, not for the restaurant in general | `qr-tokens` |
 | Cashiers do not see payout amounts, managers do; users never do | `STAFF_PERMISSIONS`, services |

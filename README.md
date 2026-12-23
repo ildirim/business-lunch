@@ -19,7 +19,7 @@ Needs Docker with Compose, and OpenSSL.
 
 ```bash
 ./scripts/generate-env.sh          # creates .env with random secrets
-# In .env, set BOOTSTRAP_ADMIN_EMAIL and BUSINESS_TIMEZONE.
+# In .env, set BOOTSTRAP_ADMIN_EMAIL and check BUSINESS_TIMEZONE (Asia/Baku).
 docker compose up --build -d
 ```
 
@@ -115,5 +115,7 @@ malformed and names it.
   appear only inside the user app.
 - **The dashboard covers daily work, not every endpoint.** Administrators, roles, promo codes, menu items
   and edits of existing records are available through the API only.
+- **Dependency override.** `apps/backend/package.json` raises `effect` and `mysql2`, which Prisma 7 pins to
+  versions with known vulnerabilities. Remove the override once Prisma updates them.
 - **English only** in the dashboard and the apps.
 - **Mobile store builds need your accounts**: signing keys, icons and an Apple team are not included.
