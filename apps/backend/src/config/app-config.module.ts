@@ -1,0 +1,18 @@
+import { Global, Module } from '@nestjs/common';
+import { ConfigModule } from '@nestjs/config';
+import { AppConfig } from './app-config';
+import { validateEnv } from './env.validation';
+
+@Global()
+@Module({
+  imports: [
+    ConfigModule.forRoot({
+      envFilePath: ['.env', '../../.env'],
+      cache: true,
+      validate: validateEnv,
+    }),
+  ],
+  providers: [AppConfig],
+  exports: [AppConfig],
+})
+export class AppConfigModule {}
