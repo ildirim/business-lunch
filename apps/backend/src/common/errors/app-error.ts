@@ -1,39 +1,62 @@
-import { HttpException, HttpStatus } from '@nestjs/common';
+import { HttpStatus } from '@nestjs/common';
 
-export interface ErrorBody {
-  code: string;
-  message: string;
-  details?: unknown;
-}
+export type ErrorDetails = Record<string, unknown> | unknown[];
 
-/** Expected failure with a stable machine-readable code. Clients branch on `code`, never on text. */
-export class AppError extends HttpException {
+/**
+ * Domain/application error with a stable machine-readable code.
+ * The global exception filter maps it onto the API error envelope.
+ */
+export class AppError extends Error {
   constructor(
+    readonly status: HttpStatus,
     readonly code: string,
     message: string,
-    status: HttpStatus,
-    readonly details?: unknown,
+    readonly details?: ErrorDetails,
   ) {
-    super({ code, message, details } satisfies ErrorBody, status);
+    super(message);
+    this.name = 'AppError';
   }
 
-  static notFound(entity: string): AppError {
-    return new AppError('NOT_FOUND', `${entity} was not found`, HttpStatus.NOT_FOUND);
+  static badRequest(
+    message: string,
+    code = 'BAD_REQUEST',
+    details?: ErrorDetails,
+  ) {
+    return new AppError(HttpStatus.BAD_REQUEST, code, message, details);
   }
 
-  static conflict(code: string, message: string, details?: unknown): AppError {
-    return new AppError(code, message, HttpStatus.CONFLICT, details);
+  static unauthorized(
+    message = 'Authentication required',
+    code = 'UNAUTHORIZED',
+  ) {
+    return new AppError(HttpStatus.UNAUTHORIZED, code, message);
   }
 
-  static rule(code: string, message: string, details?: unknown): AppError {
-    return new AppError(code, message, HttpStatus.UNPROCESSABLE_ENTITY, details);
+  static forbidden(
+    message = 'You do not have permission to perform this action',
+    code = 'FORBIDDEN',
+  ) {
+    return new AppError(HttpStatus.FORBIDDEN, code, message);
   }
 
-  static forbidden(code: string, message: string, details?: unknown): AppError {
-    return new AppError(code, message, HttpStatus.FORBIDDEN, details);
+  static notFound(message: string, code = 'NOT_FOUND') {
+    return new AppError(HttpStatus.NOT_FOUND, code, message);
   }
 
-  static unauthorized(code = 'UNAUTHORIZED', message = 'Authentication is required'): AppError {
-    return new AppError(code, message, HttpStatus.UNAUTHORIZED);
+  static conflict(message: string, code = 'CONFLICT', details?: ErrorDetails) {
+    return new AppError(HttpStatus.CONFLICT, code, message, details);
+  }
+
+  static unprocessable(
+    message: string,
+    code = 'UNPROCESSABLE',
+    details?: ErrorDetails,
+  ) {
+    return new AppError(
+      HttpStatus.UNPROCESSABLE_ENTITY,
+      code,
+      message,
+      details,
+    );
   }
 }

@@ -1,17 +1,28 @@
 import { createContext, useContext } from 'react';
-import type { AdminProfile } from '../lib/types';
+import type { AdminProfile } from '../api/auth';
 
-export interface Auth {
-  profile: AdminProfile;
-  /** Hides what the API would refuse anyway. The API makes the actual decision. */
-  can: (permission: string) => boolean;
-  signOut: () => Promise<void>;
+/** `error`: the session could not be checked (server unreachable, rate limited); not a sign-out. */
+export type AuthStatus = 'loading' | 'authenticated' | 'anonymous' | 'error';
+
+export interface AuthContextValue {
+  status: AuthStatus;
+  admin: AdminProfile | null;
+  login: (email: string, password: string) => Promise<void>;
+  logout: () => Promise<void>;
+  can: (...permissions: string[]) => boolean;
+  /** Re-attempts restoring the session after a transient failure. */
+  retry: () => void;
 }
 
-export const AuthContext = createContext<Auth | null>(null);
+export const AuthContext = createContext<AuthContextValue | null>(null);
 
-export function useAuth(): Auth {
-  const auth = useContext(AuthContext);
-  if (!auth) throw new Error('useAuth needs AuthGate above it');
-  return auth;
+export function useAuth(): AuthContextValue {
+  const value = useContext(AuthContext);
+  if (!value) throw new Error('useAuth must be used inside <AuthProvider>');
+  return value;
+}
+
+/** True when the signed-in admin holds every listed permission. */
+export function useCan(...permissions: string[]): boolean {
+  return useAuth().can(...permissions);
 }

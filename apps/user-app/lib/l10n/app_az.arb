@@ -1,0 +1,492 @@
+{
+  "@@locale": "az",
+  "appName": "Business Lunch",
+  "commonRetry": "Yenidən cəhd et",
+  "commonCancel": "Ləğv et",
+  "commonContinue": "Davam et",
+  "commonSave": "Yadda saxla",
+  "commonClose": "Bağla",
+  "commonConfirm": "Təsdiqlə",
+  "commonSeeAll": "Hamısı",
+  "commonUnlimited": "Limitsiz",
+  "commonOptional": "İstəyə bağlı",
+  "commonApply": "Tətbiq et",
+  "commonReset": "Sıfırla",
+  "commonNext": "Növbəti",
+  "commonSkip": "Keç",
+  "commonOpenSettings": "Ayarları aç",
+  "commonRefresh": "Yenilə",
+  "commonLoadMore": "Daha çox",
+  "commonNothingHere": "Hələ heç nə yoxdur",
+  "navHome": "Əsas",
+  "navDiscover": "Restoranlar",
+  "navPlans": "Abunəlik",
+  "navHistory": "Tarixçə",
+  "navProfile": "Profil",
+  "onboardingTitle1": "Hər iş günü nahar",
+  "onboardingBody1": "Bir abunəlik ilə tərəfdaş restoranlarda nahar edin.",
+  "onboardingTitle2": "Yaxınlıqdakı restoranlar",
+  "onboardingBody2": "Planınıza daxil olan menyuları xəritədə tapın.",
+  "onboardingTitle3": "QR kod ilə ödəniş",
+  "onboardingBody3": "Restoranda QR kodu göstərin — kassir onu skan edir.",
+  "onboardingStart": "Başlayaq",
+  "loginTitle": "Daxil olun",
+  "loginSubtitle": "Hesabınıza daxil olun",
+  "loginIdentifierLabel": "E-poçt və ya telefon",
+  "passwordLabel": "Şifrə",
+  "loginButton": "Daxil ol",
+  "loginForgot": "Şifrəni unutmusunuz?",
+  "loginNoAccount": "Hesabınız yoxdur?",
+  "loginCreateAccount": "Qeydiyyatdan keçin",
+  "registerTitle": "Qeydiyyat",
+  "registerTypePersonal": "Şəxsi",
+  "registerTypeCorporate": "Korporativ",
+  "registerCorporateHint": "Şirkətinizin e-poçtunuza göndərdiyi dəvət kodunu daxil edin. Kod yalnız həmin e-poçt ilə işləyir.",
+  "fullNameLabel": "Ad və soyad",
+  "phoneLabel": "Telefon nömrəsi",
+  "phoneHint": "+994501234567",
+  "emailLabel": "E-poçt",
+  "invitationCodeLabel": "Dəvət kodu",
+  "passwordHint": "Ən azı 10 simvol, hərf və rəqəm",
+  "confirmPasswordLabel": "Şifrənin təkrarı",
+  "registerButton": "Hesab yarat",
+  "registerHaveAccount": "Artıq hesabınız var?",
+  "forgotTitle": "Şifrənin bərpası",
+  "forgotBody": "E-poçt və ya telefonunuzu daxil edin. Hesab mövcuddursa, bərpa kodu göndəriləcək.",
+  "forgotSend": "Kodu göndər",
+  "forgotHaveCode": "Kodum var",
+  "resetTitle": "Yeni şifrə",
+  "resetCodeLabel": "Bərpa kodu",
+  "newPasswordLabel": "Yeni şifrə",
+  "resetButton": "Şifrəni dəyiş",
+  "resetDone": "Şifrə dəyişdirildi. Yeni şifrə ilə daxil olun.",
+  "verifyTitle": "Təsdiqləmə",
+  "verifyEmail": "E-poçtu təsdiqlə",
+  "verifyPhone": "Telefonu təsdiqlə",
+  "verifyCodeSent": "Kod {destination} ünvanına göndərildi",
+  "@verifyCodeSent": {
+    "placeholders": {
+      "destination": {
+        "type": "String"
+      }
+    }
+  },
+  "verifyCodeLabel": "6 rəqəmli kod",
+  "verifySendCode": "Kodu göndər",
+  "verified": "Təsdiqlənib",
+  "notVerified": "Təsdiqlənməyib",
+  "verifySuccess": "Uğurla təsdiqləndi",
+  "validationRequired": "Bu sahə məcburidir",
+  "validationEmail": "Düzgün e-poçt daxil edin",
+  "validationPhone": "Nömrəni beynəlxalq formatda daxil edin: +994…",
+  "validationPassword": "Ən azı 10 simvol, hərf və rəqəm olmalıdır",
+  "validationPasswordMismatch": "Şifrələr uyğun gəlmir",
+  "validationInvitationCode": "Kod 10 simvoldan ibarətdir",
+  "validationCode": "6 rəqəmli kodu daxil edin",
+  "deviceTitle": "Bu cihazı təsdiqləyin",
+  "deviceBody": "Təhlükəsizlik üçün hesab yalnız bir cihazda aktiv ola bilər. Davam etsəniz, digər cihazlarda hesabdan çıxış ediləcək.",
+  "deviceWhy": "Bu, QR kodların başqa telefondan istifadəsinin qarşısını alır.",
+  "deviceBindButton": "Bu cihazı istifadə et",
+  "deviceSignOutInstead": "Hesabdan çıx",
+  "noticeSessionRevoked": "Hesabınız başqa cihazda aktivləşdirildi, buna görə bu cihazda çıxış edildi.",
+  "noticeSessionExpired": "Sessiyanın müddəti bitdi. Yenidən daxil olun.",
+  "noticeAccountInactive": "Hesabınız deaktiv edilib. Dəstək xidməti ilə əlaqə saxlayın.",
+  "homeGreeting": "Salam, {name}",
+  "@homeGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeNoSubscriptionTitle": "Aktiv abunəlik yoxdur",
+  "homeNoSubscriptionBody": "Nahar etmək üçün plan seçin.",
+  "homeChoosePlan": "Plan seç",
+  "homeValidUntil": "{date} tarixinədək",
+  "@homeValidUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "homeRemainingToday": "Bu gün",
+  "homeRemainingMonth": "Bu ay",
+  "homeRemainingTotal": "Cəmi",
+  "homeLunchesLeft": "Qalan naharlar",
+  "homeTodayAvailability": "Bu günkü nahar",
+  "homeServingNow": "{count, plural, =0{Hazırda planınıza daxil nahar verilmir} other{{count} restoranda indi nahar var}}",
+  "@homeServingNow": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeNoLunchToday": "Bu günkü limitiniz bitib",
+  "homeGetLunch": "Nahar üçün QR",
+  "homeNearby": "Yaxınlıqda",
+  "homeRecommended": "Tövsiyə olunur",
+  "homeRecommendedHint": "Planınıza daxil olan və indi nahar verən restoranlar",
+  "homeRecent": "Son ziyarətlər",
+  "homePendingPayment": "Ödəniş gözlənilir",
+  "homeLocationOff": "Yaxınlıqdakı restoranları görmək üçün məkana icazə verin.",
+  "discoverTitle": "Restoranlar",
+  "discoverSearchHint": "Restoran adı",
+  "discoverList": "Siyahı",
+  "discoverMap": "Xəritə",
+  "discoverEligibleOnly": "Planıma daxil olanlar",
+  "discoverAvailableNow": "İndi nahar verir",
+  "discoverSort": "Sıralama",
+  "discoverSortDistance": "Məsafəyə görə",
+  "discoverSortName": "Ada görə",
+  "discoverRadius": "Radius: {km} km",
+  "@discoverRadius": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "discoverAreaNearMe": "Yaxınlığımda",
+  "discoverAreaCity": "Şəhər",
+  "discoverAreaMap": "Xəritədə seçilmiş ərazi",
+  "discoverSearchThisArea": "Bu ərazidə axtar",
+  "discoverCityHint": "Məs. Bakı",
+  "discoverEmpty": "Restoran tapılmadı",
+  "discoverEmptyBody": "Filtrləri dəyişin və ya radiusu artırın.",
+  "distanceMeters": "{meters} m",
+  "@distanceMeters": {
+    "placeholders": {
+      "meters": {
+        "type": "String"
+      }
+    }
+  },
+  "distanceKm": "{km} km",
+  "@distanceKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "eligibleMenus": "{count, plural, =0{Planınıza daxil menyu yoxdur} other{Planınızda {count} menyu}}",
+  "@eligibleMenus": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "servingNow": "İndi nahar verir",
+  "notServingNow": "İndi nahar vermir",
+  "branchesCount": "{count, plural, =1{1 filial} other{{count} filial}}",
+  "@branchesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lunchHours": "Nahar: {start}–{end}",
+  "@lunchHours": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "restaurantBranches": "Filiallar",
+  "branchOpeningHours": "İş saatları",
+  "branchMenus": "Nahar menyuları",
+  "branchNoMenus": "Bu filialda hələ menyu yoxdur",
+  "branchNoLunch": "Bu filial hazırda nahar vermir",
+  "menuIncluded": "Planınıza daxildir",
+  "menuUpgradeRequired": "Plan yüksəltməsi lazımdır",
+  "menuSubscriptionRequired": "Abunəlik lazımdır",
+  "menuUnavailable": "Hazırda mövcud deyil",
+  "reasonRestaurantInactive": "Restoran müvəqqəti fəaliyyət göstərmir",
+  "reasonBranchInactive": "Filial bağlıdır",
+  "reasonLunchNotOffered": "Filial hazırda nahar vermir",
+  "reasonMenuInactive": "Menyu deaktivdir",
+  "reasonNotYetValid": "Menyu hələ başlamayıb",
+  "reasonExpired": "Menyunun müddəti bitib",
+  "reasonNotServedToday": "Bu gün verilmir",
+  "reasonOutsideHours": "Nahar saatlarından kənar",
+  "menuItems": "Menyuya daxildir",
+  "menuRegularPrice": "Dəyəri",
+  "menuServedOn": "Verilir: {days}, {start}–{end}",
+  "@menuServedOn": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "menuGetQr": "Bu menyu üçün QR",
+  "menuNotIncludedExplanation": "Bu menyu \"{plan}\" planınıza daxil deyil. Onu almaq üçün aşağıdakı planlardan birinə keçin.",
+  "@menuNotIncludedExplanation": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "menuNoSubscriptionExplanation": "Nahar almaq üçün bu menyunu daxil edən plana abunə olun.",
+  "menuUpgradeOptions": "Bu menyunu daxil edən planlar",
+  "menuNoUpgradeOptions": "Hazırda bu menyunu daxil edən satışda plan yoxdur.",
+  "menuSelect": "Menyu seçin",
+  "weekdayShort1": "B.e",
+  "weekdayShort2": "Ç.a",
+  "weekdayShort3": "Ç",
+  "weekdayShort4": "C.a",
+  "weekdayShort5": "C",
+  "weekdayShort6": "Ş",
+  "weekdayShort7": "B",
+  "everyDay": "Hər gün",
+  "qrTitle": "Nahar QR kodu",
+  "qrLocating": "Məkanınız müəyyən edilir…",
+  "qrGenerating": "Təhlükəsiz kod yaradılır…",
+  "qrShowToStaff": "Kodu kassirə göstərin",
+  "qrExpiresIn": "{seconds} saniyə etibarlıdır",
+  "@qrExpiresIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "qrExpired": "Kodun müddəti bitdi",
+  "qrGenerateAgain": "Yeni kod yarat",
+  "qrAutoRefreshed": "Kod avtomatik yeniləndi",
+  "qrRefreshLimitReached": "Kod avtomatik yenilənmir. Hazır olanda yeni kod yaradın.",
+  "qrScanned": "Kassir təsdiqləyir…",
+  "qrRedeemedTitle": "Nuş olsun!",
+  "qrRedeemedBody": "Nahar qeydə alındı.",
+  "qrSecurityNote": "Kod 30 saniyə etibarlıdır, yalnız bir dəfə istifadə olunur və yalnız bu filialda işləyir.",
+  "qrDone": "Hazırdır",
+  "qrPreparing": "Hazırlanır",
+  "locationDisabled": "GPS söndürülüb. Məkan xidmətlərini aktiv edin.",
+  "locationDenied": "Məkana icazə verilmədi. Nahar üçün restoranda olduğunuzu təsdiqləməliyik.",
+  "locationDeniedForever": "Məkan icazəsi bağlıdır. Tətbiq ayarlarından icazə verin.",
+  "locationUnavailable": "Məkan müəyyən edilə bilmədi. Açıq yerə keçib yenidən cəhd edin.",
+  "locationAccuracy": "Məkan dəqiqliyi kifayət deyil. Bir az gözləyib yenidən cəhd edin.",
+  "locationTooFar": "Restorandan çox uzaqsınız ({distance}). Filialın 200 metrliyində olmalısınız.",
+  "@locationTooFar": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "locationMocked": "Saxta məkan aşkarlandı. Məkan saxtalaşdırma tətbiqlərini söndürün.",
+  "locationStale": "Məkan məlumatı köhnədir. Yenidən cəhd edin.",
+  "locationRejected": "Məkanınız təsdiqlənmədi. Cihazın saatını və GPS-i yoxlayın.",
+  "errorNoInternet": "İnternet bağlantısı yoxdur. Bağlantını yoxlayın.",
+  "errorTimeout": "Server cavab vermir. Bir az sonra yenidən cəhd edin.",
+  "errorServer": "Serverdə xəta baş verdi. Bir az sonra yenidən cəhd edin.",
+  "errorUnauthorized": "Yenidən daxil olmalısınız.",
+  "errorForbidden": "Bu əməliyyata icazəniz yoxdur.",
+  "errorNotFound": "Məlumat tapılmadı.",
+  "errorConflict": "Əməliyyat artıq icra olunub.",
+  "errorValidation": "Daxil edilən məlumatları yoxlayın.",
+  "errorTooManyRequests": "Çox sayda cəhd. Bir dəqiqə gözləyin.",
+  "errorUnknown": "Gözlənilməz xəta baş verdi.",
+  "errorInvalidCredentials": "E-poçt/telefon və ya şifrə yanlışdır.",
+  "errorAccountExists": "Bu e-poçt və ya telefonla hesab artıq mövcuddur.",
+  "errorInvalidInvitation": "Dəvət kodu yanlışdır, müddəti bitib və ya başqa e-poçt üçündür.",
+  "errorCompanyInactive": "Şirkət hesabı aktiv deyil.",
+  "errorAlreadyMember": "Siz artıq şirkət üzvüsünüz.",
+  "errorDeviceNotVerified": "Bu cihaz hesabınız üçün təsdiqlənməyib. Cihazı yenidən təsdiqləyin.",
+  "errorReauthFailed": "Şifrə yanlışdır.",
+  "errorNoActiveSubscription": "Aktiv abunəliyiniz yoxdur və ya müddəti bitib.",
+  "errorMenuNotInPlan": "Bu menyu abunəliyinizə daxil deyil.",
+  "errorMenuNotAtBranch": "Bu menyu seçilmiş filialda verilmir.",
+  "errorLunchNotAvailable": "Bu nahar hazırda mövcud deyil.",
+  "errorDailyLimit": "Bu günkü nahar limitiniz bitib.",
+  "errorMonthlyLimit": "Bu ayın nahar limiti bitib.",
+  "errorTotalLimit": "Abunəliyin bütün naharlarından istifadə edilib.",
+  "errorQrExpired": "QR kodun müddəti bitib. Yeni kod yaradın.",
+  "errorSubscriptionActive": "Artıq aktiv abunəliyiniz var.",
+  "errorPlanNotAvailable": "Bu plan hazırda satışda deyil.",
+  "errorCompanyBilling": "Şirkətinizin ödəniş hesabı hələ hazır deyil. Şirkət administratoru ilə əlaqə saxlayın.",
+  "errorInvalidResetToken": "Bərpa kodu yanlışdır və ya müddəti bitib.",
+  "errorInvalidVerificationCode": "Kod yanlışdır və ya müddəti bitib.",
+  "errorAlreadyVerified": "Artıq təsdiqlənib.",
+  "errorTooManyCodes": "Çox sayda kod istənilib. Sonra yenidən cəhd edin.",
+  "errorPaymentProvider": "Ödəniş xidməti əlçatan deyil. Pul tutulmayıb, yenidən cəhd edin.",
+  "errorNoPendingPurchase": "Ödəniş gözləyən alış yoxdur.",
+  "errorEmailLocked": "Şirkət üzvləri e-poçtu dəyişə bilməz.",
+  "promoNotFound": "Belə promo kod yoxdur.",
+  "promoInactive": "Promo kod aktiv deyil.",
+  "promoNotStarted": "Promo kod hələ qüvvədə deyil.",
+  "promoExpired": "Promo kodun müddəti bitib.",
+  "promoNotApplicable": "Promo kod bu plana aid deyil.",
+  "promoCurrency": "Promo kod bu valyutaya aid deyil.",
+  "promoMinPurchase": "Plan qiyməti minimum məbləğdən aşağıdır.",
+  "promoUsageLimit": "Promo kodun limiti bitib.",
+  "promoUserLimit": "Bu promo koddan artıq istifadə etmisiniz.",
+  "plansTitle": "Abunəlik",
+  "plansMySubscription": "Mənim abunəliyim",
+  "plansAvailable": "Planlar",
+  "plansCompare": "Müqayisə et",
+  "plansCompareHint": "Müqayisə üçün ən azı iki plan seçin",
+  "plansDuration": "{months, plural, =1{1 ay} other{{months} ay}}",
+  "@plansDuration": {
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
+  "plansLimitDaily": "Gündəlik",
+  "plansLimitMonthly": "Aylıq",
+  "plansLimitTotal": "Cəmi",
+  "plansLunchLimits": "Nahar limitləri",
+  "plansMenuCount": "{count, plural, =1{1 menyu} other{{count} menyu}}",
+  "@plansMenuCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "plansIncludedMenus": "Daxil olan restoranlar və menyular",
+  "plansBuy": "Bu planı al",
+  "plansEmpty": "Hazırda satışda plan yoxdur",
+  "plansPrice": "Qiymət",
+  "plansDurationLabel": "Müddət",
+  "plansRestaurants": "Restoranlar",
+  "plansCurrent": "Cari plan",
+  "checkoutTitle": "Alışın təsdiqi",
+  "checkoutPromoLabel": "Promo kod",
+  "checkoutApplyPromo": "Tətbiq et",
+  "checkoutPromoApplied": "Promo kod tətbiq olundu",
+  "checkoutListPrice": "Plan qiyməti",
+  "checkoutDiscount": "Endirim",
+  "checkoutTotal": "Cəmi",
+  "checkoutYouPay": "Siz ödəyirsiniz",
+  "checkoutCompanyPays": "Şirkət ödəyir",
+  "checkoutConfirm": "Ödənişə keç",
+  "checkoutConfirmFree": "Aktivləşdir",
+  "checkoutNote": "Abunəlik yalnız ödəniş provayderi ödənişi təsdiqlədikdən sonra aktivləşir.",
+  "checkoutReplacesPending": "Ödəniş gözləyən əvvəlki alış ləğv ediləcək.",
+  "paymentTitle": "Ödəniş",
+  "paymentPending": "Ödəniş gözlənilir",
+  "paymentPendingBody": "Ödənişi ödəniş səhifəsində tamamlayın. Status avtomatik yenilənəcək.",
+  "paymentAwaitingProvider": "Ödəniş provayderinin təsdiqi gözlənilir.",
+  "paymentSucceeded": "Ödəniş təsdiqləndi",
+  "paymentSucceededBody": "Abunəliyiniz aktivdir. Nuş olsun!",
+  "paymentFailed": "Ödəniş uğursuz oldu",
+  "paymentFailedBody": "Pul tutulmayıb. Yenidən cəhd edə bilərsiniz.",
+  "paymentCancelled": "Ödəniş ləğv edildi",
+  "paymentOpenCheckout": "Ödəniş səhifəsini aç",
+  "paymentCheckoutFailed": "Ödəniş səhifəsi açıla bilmədi.",
+  "paymentCancel": "Alışı ləğv et",
+  "paymentCancelConfirm": "Alış ləğv edilsin? Ödəniş edilməyəcək.",
+  "paymentSandbox": "Test ödənişi (yalnız inkişaf mühiti)",
+  "paymentSandboxApprove": "Ödənişi təsdiqlə",
+  "paymentSandboxDecline": "Rədd et",
+  "paymentToHome": "Əsas səhifəyə",
+  "paymentTryAgain": "Yenidən al",
+  "subscriptionStatusACTIVE": "Aktiv",
+  "subscriptionStatusPENDING_PAYMENT": "Ödəniş gözlənilir",
+  "subscriptionStatusEXPIRED": "Müddəti bitib",
+  "subscriptionStatusCANCELLED": "Ləğv edilib",
+  "subscriptionStatusSUSPENDED": "Dayandırılıb",
+  "subscriptionHistory": "Abunəlik tarixçəsi",
+  "subscriptionPeriod": "{from} – {to}",
+  "@subscriptionPeriod": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "subscriptionYouPaid": "Ödədiyiniz",
+  "subscriptionCompanyShare": "Şirkətin payı",
+  "subscriptionNone": "Hələ abunəlik yoxdur",
+  "subscriptionExpiredNotice": "\"{plan}\" abunəliyinizin müddəti bitib. Davam etmək üçün yeni plan seçin.",
+  "@subscriptionExpiredNotice": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "historyTitle": "Nahar tarixçəsi",
+  "historyEmpty": "Hələ nahar etməmisiniz",
+  "historyDates": "Tarix aralığı",
+  "historyRestaurant": "Restoran",
+  "historyAllRestaurants": "Bütün restoranlar",
+  "historyCompleted": "Tamamlandı",
+  "historyCancelled": "Ləğv edildi",
+  "historyReference": "Ref: {reference}",
+  "@historyReference": {
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "profileTitle": "Profil",
+  "profilePersonal": "Şəxsi məlumatlar",
+  "profileAccountType": "Hesab növü",
+  "accountTypeB2C": "Şəxsi",
+  "accountTypeB2B": "Korporativ",
+  "profileCompany": "Şirkət",
+  "profilePaymentShare": "Ödəniş bölgüsü",
+  "allocationUSER_PAYS_100": "100% işçi",
+  "allocationSPLIT_50_50": "50% işçi / 50% şirkət",
+  "allocationCOMPANY_PAYS_100": "100% şirkət",
+  "allocationDefault": "Şirkətin standart qaydası",
+  "profileJoinCompany": "Şirkətə qoşul",
+  "profileJoinCompanyHint": "Şirkətinizin e-poçtunuza göndərdiyi dəvət kodunu daxil edin.",
+  "profileJoined": "Şirkətə qoşuldunuz",
+  "profileSubscription": "Abunəlik",
+  "profileDevices": "Cihazlar",
+  "profileSecurity": "Təhlükəsizlik",
+  "profileLanguage": "Dil",
+  "profileLogout": "Hesabdan çıx",
+  "profileLogoutConfirm": "Hesabdan çıxmaq istəyirsiniz?",
+  "profileEdit": "Redaktə et",
+  "profileSaved": "Yadda saxlanıldı",
+  "profileContactChangeNote": "E-poçt və ya telefon dəyişsə, onu yenidən təsdiqləməlisiniz.",
+  "devicesTitle": "Cihazlar",
+  "devicesThis": "Bu cihaz",
+  "devicesActive": "Aktiv",
+  "devicesRevoked": "Ləğv edilib",
+  "devicesBoundAt": "Qoşulub: {date}",
+  "@devicesBoundAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "devicesRevoke": "Ayır",
+  "devicesRevokeConfirm": "Bu cihaz ayrılsın? Həmin cihazda hesabdan çıxış ediləcək.",
+  "devicesOnePolicy": "Hesab eyni anda yalnız bir cihazda aktiv ola bilər.",
+  "securityTitle": "Təhlükəsizlik",
+  "securityChangePassword": "Şifrəni dəyiş",
+  "securityChangePasswordHint": "Bərpa kodu e-poçtunuza göndəriləcək.",
+  "securityRebind": "Bu cihazı yenidən təsdiqlə",
+  "securityLocationNote": "QR kod yaradarkən məkanınız yoxlanılır. GPS yoxlaması dələduzluq riskini azaldır, lakin tam qoruma vermir; şübhəli cəhdlər qeydə alınır.",
+  "languageAz": "Azərbaycan dili",
+  "languageEn": "English",
+  "languageRu": "Русский",
+  "profileVerification": "Təsdiqləmə"
+}

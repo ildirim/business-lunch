@@ -1,0 +1,309 @@
+{
+  "@@locale": "az",
+  "appName": "Business Lunch Partner",
+  "commonRetry": "Yenidən cəhd et",
+  "commonCancel": "Ləğv et",
+  "commonConfirm": "Təsdiqlə",
+  "commonClose": "Bağla",
+  "commonApply": "Tətbiq et",
+  "commonLoadMore": "Daha çox",
+  "commonOpenSettings": "Ayarları aç",
+  "commonRefresh": "Yenilə",
+  "commonAll": "Hamısı",
+  "commonUnlimited": "Limitsiz",
+  "commonSeeAll": "Hamısı",
+  "commonNothing": "Hələ heç nə yoxdur",
+  "navHome": "Əsas",
+  "navScan": "Skan",
+  "navHistory": "Tarixçə",
+  "navStatistics": "Statistika",
+  "navMore": "Digər",
+  "loginTitle": "Tərəfdaş girişi",
+  "loginSubtitle": "Restoran əməkdaşları üçün",
+  "loginIdentifierLabel": "Telefon və ya e-poçt",
+  "passwordLabel": "Şifrə",
+  "loginButton": "Daxil ol",
+  "loginForgot": "Şifrəni unutmusunuz?",
+  "loginDeviceNote": "Skanlar yalnız daxil olduğunuz cihazdan qəbul edilir.",
+  "forgotTitle": "Şifrənin bərpası",
+  "forgotBody": "Telefon və ya e-poçtunuzu daxil edin. Hesab mövcuddursa, bərpa kodu göndəriləcək.",
+  "forgotSend": "Kodu göndər",
+  "forgotHaveCode": "Kodum var",
+  "resetTitle": "Yeni şifrə",
+  "resetCodeLabel": "Bərpa kodu",
+  "resetButton": "Şifrəni dəyiş",
+  "resetDone": "Şifrə dəyişdirildi. Yeni şifrə ilə daxil olun.",
+  "validationRequired": "Bu sahə məcburidir",
+  "validationPassword": "Ən azı 10 simvol, hərf və rəqəm olmalıdır",
+  "noticeSessionRevoked": "Sessiyanız bağlandı. Yenidən daxil olun.",
+  "noticeSessionExpired": "Sessiyanın müddəti bitdi. Yenidən daxil olun.",
+  "noticeAccountInactive": "Hesabınız deaktiv edilib. Restoran rəhbərliyi ilə əlaqə saxlayın.",
+  "branchSelectTitle": "Filial seçin",
+  "branchSelectBody": "Skanlar seçdiyiniz filial üçün yoxlanılır. Yalnız sizə təyin olunmuş filiallar göstərilir.",
+  "branchCurrent": "Cari filial",
+  "branchChange": "Filialı dəyiş",
+  "branchNoneAssigned": "Sizə heç bir filial təyin olunmayıb.",
+  "branchLunchOn": "Nahar xidməti aktivdir",
+  "branchLunchOff": "Nahar xidməti dayandırılıb",
+  "branchLunchHours": "Nahar: {start}–{end}",
+  "@branchLunchHours": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "branchOpeningHours": "İş saatları",
+  "branchAddress": "Ünvan",
+  "branchPhone": "Telefon",
+  "branchToggleLunch": "Nahar xidməti",
+  "branchToggleHint": "Söndürüldükdə bu filialda QR kodlar qəbul edilmir.",
+  "branchPauseConfirm": "Bu filialda nahar xidməti dayandırılsın?",
+  "branchClosed": "Bağlı",
+  "branchesTitle": "Filiallar",
+  "menusTitle": "Nahar menyuları",
+  "menusEmpty": "Bu filialda menyu yoxdur",
+  "menuAvailableNow": "İndi verilir",
+  "menuNotAvailable": "İndi verilmir",
+  "menuReadOnlyNote": "Menyu, qiymət və plan uyğunluğu platforma administratoru tərəfindən idarə olunur.",
+  "menuServed": "{days}, {start}–{end}",
+  "@menuServed": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "menuStatusDRAFT": "Qaralama",
+  "menuStatusINACTIVE": "Deaktiv",
+  "menuStatusACTIVE": "Aktiv",
+  "everyDay": "Hər gün",
+  "weekdayShort1": "B.e",
+  "weekdayShort2": "Ç.a",
+  "weekdayShort3": "Ç",
+  "weekdayShort4": "C.a",
+  "weekdayShort5": "C",
+  "weekdayShort6": "Ş",
+  "weekdayShort7": "B",
+  "reasonRESTAURANT_INACTIVE": "Restoran deaktivdir",
+  "reasonBRANCH_INACTIVE": "Filial deaktivdir",
+  "reasonLUNCH_NOT_OFFERED": "Nahar xidməti dayandırılıb",
+  "reasonMENU_INACTIVE": "Menyu aktiv deyil",
+  "reasonMENU_NOT_YET_VALID": "Menyu hələ başlamayıb",
+  "reasonMENU_EXPIRED": "Menyunun müddəti bitib",
+  "reasonNOT_SERVED_TODAY": "Bu gün verilmir",
+  "reasonOUTSIDE_SERVING_HOURS": "Nahar saatlarından kənar",
+  "homeGreeting": "Salam, {name}",
+  "@homeGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeToday": "Bu gün",
+  "homeRedemptions": "Naharlar",
+  "homeSuccessfulScans": "Uğurlu skan",
+  "homeFailedScans": "Uğursuz skan",
+  "homePending": "Təsdiq gözləyir",
+  "homePayout": "Təxmini ödəniş",
+  "homeRecent": "Son əməliyyatlar",
+  "homeScanCta": "QR kodu skan et",
+  "homeNoActivity": "Bu gün hələ nahar verilməyib",
+  "roleOWNER": "Sahibkar",
+  "roleMANAGER": "Menecer",
+  "roleCASHIER": "Kassir",
+  "scanTitle": "QR kodu skan edin",
+  "scanGuidance": "Müştərinin QR kodunu çərçivəyə yerləşdirin",
+  "scanBranch": "Filial: {branch}",
+  "@scanBranch": {
+    "placeholders": {
+      "branch": {
+        "type": "String"
+      }
+    }
+  },
+  "scanVerifying": "Server yoxlayır…",
+  "scanLocating": "Məkan yoxlanılır…",
+  "scanConfirming": "Nahar qeydə alınır…",
+  "scanVerifiedTitle": "QR kod təsdiqləndi",
+  "scanVerifiedHint": "Düzgün yeməyi verdiyinizə əmin olun, sonra təsdiqləyin.",
+  "scanCustomer": "Müştəri",
+  "scanPlan": "Abunəlik",
+  "scanRestaurant": "Restoran",
+  "scanBranchLabel": "Filial",
+  "scanMenu": "Nahar menyusu",
+  "scanItems": "Tərkibi",
+  "scanRemainingToday": "Bu gün qalan",
+  "scanValidFor": "Təsdiq üçün {seconds} san.",
+  "@scanValidFor": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "scanConfirmLunch": "Naharı təsdiqlə",
+  "scanCancel": "Ləğv et",
+  "scanRedeemedTitle": "Nahar qeydə alındı",
+  "scanReference": "Ref: {reference}",
+  "@scanReference": {
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "scanNext": "Növbəti müştəri",
+  "scanFailedTitle": "Qəbul edilmədi",
+  "scanVerificationExpired": "Təsdiq müddəti bitdi. Kodu yenidən skan edin.",
+  "scanNotOurCode": "Bu Business Lunch QR kodu deyil.",
+  "scanCameraDenied": "Kameraya icazə verilməyib. Skan üçün ayarlardan icazə verin.",
+  "scanCameraUnavailable": "Kamera işə salına bilmədi.",
+  "scanTorch": "Fənər",
+  "scanSwitchCamera": "Kameranı dəyiş",
+  "scanNoBranch": "Skan etmək üçün əvvəlcə filial seçin.",
+  "errQR_EXPIRED": "QR kodun müddəti bitib. Müştəridən yeni kod yaratmasını xahiş edin.",
+  "errQR_ALREADY_USED": "Bu QR kod artıq istifadə olunub.",
+  "errQR_ALREADY_SCANNED": "Bu QR kod artıq başqa əməkdaş tərəfindən skan edilib.",
+  "errQR_INVALID": "Etibarsız QR kod.",
+  "errQR_REVOKED": "Bu kod əvəz olunub. Müştəridən yeni kodu göstərməsini xahiş edin.",
+  "errQR_FAILED": "Bu QR kod artıq istifadə edilə bilməz.",
+  "errQR_BRANCH_MISMATCH": "Bu kod başqa filial üçün yaradılıb.",
+  "errSUBSCRIPTION_NOT_ACTIVE": "Müştərinin abunəliyi aktiv deyil və ya müddəti bitib.",
+  "errMENU_NOT_IN_PLAN": "Bu menyu müştərinin planına daxil deyil.",
+  "errBRANCH_NOT_AUTHORIZED": "Bu filialda nahar qeydə almağa icazəniz yoxdur.",
+  "errSCANNER_DEVICE_NOT_AUTHORIZED": "Skan yalnız daxil olduğunuz cihazdan edilə bilər. Yenidən daxil olun.",
+  "errSTAFF_ACCESS_DISABLED": "Əməkdaş girişi deaktiv edilib.",
+  "errLOCATION_OUT_OF_RANGE": "Bu cihaz filialdan çox uzaqdadır ({distance}).",
+  "@errLOCATION_OUT_OF_RANGE": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "errLOCATION_MOCKED": "Saxta məkan aşkarlandı.",
+  "errLOCATION_ACCURACY": "Məkan dəqiqliyi kifayət deyil. Yenidən cəhd edin.",
+  "errLOCATION_STALE": "Məkan məlumatı köhnədir. Yenidən cəhd edin.",
+  "errLOCATION_REJECTED": "Məkan təsdiqlənmədi. Cihazın saatını və GPS-i yoxlayın.",
+  "errDAILY_LIMIT_REACHED": "Müştərinin bu günkü nahar limiti bitib.",
+  "errMONTHLY_LIMIT_REACHED": "Müştərinin aylıq nahar limiti bitib.",
+  "errTOTAL_LIMIT_REACHED": "Müştərinin abunəliyindəki bütün naharlar istifadə olunub.",
+  "errLUNCH_NOT_AVAILABLE": "Bu nahar hazırda mövcud deyil.",
+  "errCUSTOMER_INACTIVE": "Müştərinin hesabı aktiv deyil.",
+  "errINVALID_VERIFICATION": "Bu təsdiq sizin sessiyanız üçün etibarlı deyil. Kodu yenidən skan edin.",
+  "errREDEMPTION_IN_PROGRESS": "Əməliyyat hələ icra olunur. Bir an gözləyin.",
+  "errINVALID_CREDENTIALS": "Telefon/e-poçt və ya şifrə yanlışdır.",
+  "errINVALID_RESET_TOKEN": "Bərpa kodu yanlışdır və ya müddəti bitib.",
+  "errMISSING_PERMISSION": "Bu əməliyyata icazəniz yoxdur.",
+  "errNoInternet": "İnternet bağlantısı yoxdur. Bağlantını yoxlayın.",
+  "errTimeout": "Server cavab vermir. Yenidən cəhd edin.",
+  "errServer": "Serverdə xəta baş verdi. Bir az sonra yenidən cəhd edin.",
+  "errUnauthorized": "Yenidən daxil olmalısınız.",
+  "errForbidden": "Bu əməliyyata icazəniz yoxdur.",
+  "errNotFound": "Məlumat tapılmadı.",
+  "errConflict": "Əməliyyat artıq icra olunub.",
+  "errValidation": "Məlumatları yoxlayın.",
+  "errTooManyRequests": "Çox sayda cəhd. Bir dəqiqə gözləyin.",
+  "errUnknown": "Gözlənilməz xəta baş verdi.",
+  "locationDisabled": "GPS söndürülüb. Məkan xidmətlərini aktiv edin.",
+  "locationDenied": "Məkana icazə verilməyib. Skan üçün filialda olduğunuzu təsdiqləməliyik.",
+  "locationDeniedForever": "Məkan icazəsi bağlıdır. Tətbiq ayarlarından icazə verin.",
+  "locationUnavailable": "Məkan müəyyən edilə bilmədi. Yenidən cəhd edin.",
+  "locationAccuracy": "Məkan dəqiqliyi kifayət deyil. Bir az gözləyin.",
+  "distanceMeters": "{meters} m",
+  "@distanceMeters": {
+    "placeholders": {
+      "meters": {
+        "type": "String"
+      }
+    }
+  },
+  "distanceKm": "{km} km",
+  "@distanceKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "historyTitle": "Əməliyyat tarixçəsi",
+  "historyEmpty": "Seçilmiş dövrdə nahar yoxdur",
+  "historyToday": "Bu gün",
+  "historyYesterday": "Dünən",
+  "historyLast7": "Son 7 gün",
+  "historyLast30": "Son 30 gün",
+  "historyCustom": "Tarix seç",
+  "historyMenu": "Menyu",
+  "historyAllMenus": "Bütün menyular",
+  "historyStatus": "Status",
+  "historyCompleted": "Tamamlandı",
+  "historyCancelled": "Ləğv edildi",
+  "historyStaff": "Əməkdaş: {name}",
+  "@historyStaff": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "historyPayout": "Ödəniş: {amount}",
+  "@historyPayout": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "statsTitle": "Statistika",
+  "statsToday": "Bu gün",
+  "statsWeek": "Son 7 gün",
+  "statsMonth": "Bu ay",
+  "statsRedemptions": "Naharlar",
+  "statsPayout": "Təxmini ödəniş",
+  "statsFailed": "Uğursuz yoxlamalar",
+  "statsDaily": "Gündəlik naharlar (30 gün)",
+  "statsTopMenus": "Ən populyar menyular (bu ay)",
+  "statsFailureReasons": "Uğursuzluq səbəbləri (30 gün)",
+  "statsNoData": "Məlumat yoxdur",
+  "statsRestricted": "Statistika yalnız sahibkar və menecerlər üçündür.",
+  "staffTitle": "Əməkdaşlar",
+  "staffEmpty": "Əməkdaş tapılmadı",
+  "staffBranches": "Filiallar",
+  "staffLastLogin": "Son giriş: {date}",
+  "@staffLastLogin": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "staffNeverLoggedIn": "Hələ daxil olmayıb",
+  "staffStatusACTIVE": "Aktiv",
+  "staffStatusSUSPENDED": "Dayandırılıb",
+  "staffStatusDISABLED": "Deaktiv",
+  "staffReadOnlyNote": "Əməkdaşların əlavə edilməsi və dəyişdirilməsi platforma administratoru tərəfindən edilir.",
+  "staffSearch": "Ad və ya telefon",
+  "notificationsTitle": "Bildirişlər",
+  "notificationsEmpty": "Bildiriş yoxdur",
+  "moreTitle": "Digər",
+  "profileTitle": "Profil",
+  "profileRole": "Vəzifə",
+  "profileRestaurant": "Restoran",
+  "profileLanguage": "Dil",
+  "profileLogout": "Hesabdan çıx",
+  "profileLogoutConfirm": "Hesabdan çıxmaq istəyirsiniz?",
+  "languageAz": "Azərbaycan dili",
+  "languageEn": "English",
+  "languageRu": "Русский"
+}

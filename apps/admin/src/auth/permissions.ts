@@ -1,0 +1,31 @@
+/** Mirrors the backend permission catalog (apps/backend/src/modules/access-control/permissions.ts). */
+export const P = {
+  ADMIN_USERS_READ: 'admin-users:read',
+  ADMIN_USERS_WRITE: 'admin-users:write',
+  ROLES_READ: 'roles:read',
+  ROLES_WRITE: 'roles:write',
+  USERS_READ: 'users:read',
+  USERS_WRITE: 'users:write',
+  COMPANIES_READ: 'companies:read',
+  COMPANIES_WRITE: 'companies:write',
+  RESTAURANTS_READ: 'restaurants:read',
+  RESTAURANTS_WRITE: 'restaurants:write',
+  STAFF_READ: 'staff:read',
+  STAFF_WRITE: 'staff:write',
+  MENUS_READ: 'menus:read',
+  MENUS_WRITE: 'menus:write',
+  PLANS_READ: 'plans:read',
+  PLANS_WRITE: 'plans:write',
+  SUBSCRIPTIONS_READ: 'subscriptions:read',
+  PROMO_CODES_READ: 'promo-codes:read',
+  PROMO_CODES_WRITE: 'promo-codes:write',
+  PAYMENTS_READ: 'payments:read',
+  REDEMPTIONS_READ: 'redemptions:read',
+  REDEMPTIONS_CANCEL: 'redemptions:cancel',
+  SETTLEMENTS_READ: 'settlements:read',
+  SETTLEMENTS_WRITE: 'settlements:write',
+  AUDIT_LOGS_READ: 'audit-logs:read',
+  REPORTS_READ: 'reports:read',
+} as const;
+
+export type PermissionCode = (typeof P)[keyof typeof P];

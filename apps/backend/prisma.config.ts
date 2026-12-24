@@ -1,12 +1,16 @@
-import { config } from 'dotenv';
+import { config as loadEnv } from 'dotenv';
 import { defineConfig } from 'prisma/config';
 
-// Local commands read apps/backend/.env first, then the repository-root .env. Real variables win.
-config({ path: ['.env', '../../.env'], quiet: true });
-
+// App-local .env first, then the monorepo root .env (shared with docker-compose).
+loadEnv({ path: ['.env', '../../.env'], quiet: true });
+// DATABASE_URL is only required by commands that talk to the database (migrate, studio).
+// `prisma generate` runs without it, e.g. during the Docker build.
 export default defineConfig({
   schema: 'prisma/schema.prisma',
-  migrations: { path: 'prisma/migrations' },
-  // `prisma generate` needs no database, so an absent URL must not fail image builds.
-  datasource: { url: process.env.DATABASE_URL ?? '' },
+  migrations: {
+    path: 'prisma/migrations',
+  },
+  datasource: {
+    url: process.env.DATABASE_URL ?? '',
+  },
 });

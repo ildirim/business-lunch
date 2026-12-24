@@ -3,5 +3,7 @@ dist
 coverage
 .env
 .env.*
+*.log
+.agents
+.claude
 src/generated
-test

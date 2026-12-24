@@ -1,23 +1,18 @@
 import { Module } from '@nestjs/common';
-import { JwtModule } from '@nestjs/jwt';
-import { CompanyEmployeesModule } from '../company-employees/company-employees.module';
-import { AuthController } from './auth.controller';
-import { AuthService } from './auth.service';
-import { DeviceBindingService } from './device-binding.service';
-import { LoginThrottleService } from './login-throttle.service';
-import { SessionService } from './session.service';
-import { TokenService } from './token.service';
+import { CompanyEmployeesModule } from '../company-employees/company-employees.module.js';
+import { UsersModule } from '../users/users.module.js';
+import { AdminAuthController } from './admin-auth.controller.js';
+import { AdminAuthService } from './admin-auth.service.js';
+import { PartnerAuthController } from './partner-auth.controller.js';
+import { PartnerAuthService } from './partner-auth.service.js';
+import { UserAuthController } from './user-auth.controller.js';
+import { UserAuthService } from './user-auth.service.js';
+import { VerificationService } from './verification.service.js';
 
+/** Sign-in flows for the three audiences. Primitives (tokens, hashing, guards) live in AuthCoreModule. */
 @Module({
-  imports: [JwtModule.register({}), CompanyEmployeesModule],
-  controllers: [AuthController],
-  providers: [
-    AuthService,
-    SessionService,
-    TokenService,
-    DeviceBindingService,
-    LoginThrottleService,
-  ],
-  exports: [SessionService, DeviceBindingService],
+  imports: [UsersModule, CompanyEmployeesModule],
+  controllers: [AdminAuthController, UserAuthController, PartnerAuthController],
+  providers: [AdminAuthService, UserAuthService, PartnerAuthService, VerificationService],
 })
 export class AuthModule {}

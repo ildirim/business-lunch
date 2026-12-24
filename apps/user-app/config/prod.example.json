@@ -1,0 +1,5 @@
+{
+  "APP_ENV": "production",
+  "API_BASE_URL": "https://api.example.com/api/v1",
+  "PAYMENT_GATEWAY": "hosted"
+}

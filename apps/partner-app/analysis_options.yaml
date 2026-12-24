@@ -5,6 +5,18 @@ analyzer:
     - build/**
     - android/**
     - ios/**
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - lib/l10n/generated/**
+  errors:
+    invalid_annotation_target: ignore
+
+linter:
+  rules:
+    prefer_const_constructors: true
+    prefer_final_locals: true
+    avoid_print: true
+    unawaited_futures: true
 
 formatter:
-  page_width: 100
+  page_width: 160

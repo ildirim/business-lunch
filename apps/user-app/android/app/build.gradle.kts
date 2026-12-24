@@ -6,14 +6,18 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
-// Release signing comes from android/key.properties, which is never committed. See the app README.
-val keystoreFile = rootProject.file("key.properties")
-val keystore = Properties().apply {
-    if (keystoreFile.exists()) keystoreFile.inputStream().use { load(it) }
+// Machine-local values (never committed): android/local.properties and android/key.properties.
+val localProperties = Properties().apply {
+    val file = rootProject.file("local.properties")
+    if (file.exists()) file.inputStream().use { load(it) }
+}
+val keystoreProperties = Properties().apply {
+    val file = rootProject.file("key.properties")
+    if (file.exists()) file.inputStream().use { load(it) }
 }
 
 android {
-    namespace = "com.businesslunch.user_app"
+    namespace = "com.businesslunch.business_lunch_user"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -23,9 +27,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.businesslunch.user_app"
-        // You can update the following values to match your application needs.
-        // For more information, see: https://flutter.dev/to/review-gradle-config.
+        applicationId = "com.businesslunch.business_lunch_user"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         // Uses the version code from pubspec.yaml. When using split APKs, 1000 * ABI_VERSION
@@ -34,23 +36,27 @@ android {
         // flag during build.
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+        // Google Maps key: MAPS_API_KEY in android/local.properties or the environment.
+        manifestPlaceholders["mapsApiKey"] =
+            localProperties.getProperty("MAPS_API_KEY") ?: System.getenv("MAPS_API_KEY") ?: ""
     }
 
     signingConfigs {
-        if (keystoreFile.exists()) {
+        if (keystoreProperties.containsKey("storeFile")) {
             create("release") {
-                storeFile = file(keystore.getProperty("storeFile"))
-                storePassword = keystore.getProperty("storePassword")
-                keyAlias = keystore.getProperty("keyAlias")
-                keyPassword = keystore.getProperty("keyPassword")
+                storeFile = file(keystoreProperties.getProperty("storeFile"))
+                storePassword = keystoreProperties.getProperty("storePassword")
+                keyAlias = keystoreProperties.getProperty("keyAlias")
+                keyPassword = keystoreProperties.getProperty("keyPassword")
             }
         }
     }
 
     buildTypes {
         release {
-            // Without key.properties the release build stays unsigned and cannot be published.
-            signingConfig = signingConfigs.findByName("release")
+            // Release builds are signed with android/key.properties when present. Without it they fall
+            // back to the debug key, which is only suitable for local `flutter run --release`.
+            signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
         }
     }
 }

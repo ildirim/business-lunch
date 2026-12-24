@@ -46,3 +46,8 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Machine-local secrets
+/ios/Flutter/Secrets.xcconfig
+/config/*.json
+!/config/*.example.json

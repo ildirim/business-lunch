@@ -1,25 +1,14 @@
-import { Controller, Get, Module, Query } from '@nestjs/common';
-import { ApiTags } from '@nestjs/swagger';
-import { PageQuery } from '../../common/http/pagination';
-import { AllowFor, RequirePermissions } from '../../common/security/decorators';
-import { PaymentsService } from './payments.service';
-
-@ApiTags('Admin: payments')
-@AllowFor('ADMIN')
-@Controller('admin/payments')
-class PaymentsController {
-  constructor(private readonly payments: PaymentsService) {}
-
-  @Get()
-  @RequirePermissions('subscriptions:read')
-  list(@Query() query: PageQuery) {
-    return this.payments.list(query);
-  }
-}
+import { Module } from '@nestjs/common';
+import { SubscriptionLifecycleModule } from '../subscriptions/subscription-lifecycle.module.js';
+import { AdminPaymentsController, PaymentsController } from './payments.controller.js';
+import { PaymentsService } from './payments.service.js';
+import { PaymentProviderRegistry } from './providers/payment-provider.registry.js';
+import { SandboxPaymentProvider } from './providers/sandbox-payment.provider.js';
 
 @Module({
-  controllers: [PaymentsController],
-  providers: [PaymentsService],
-  exports: [PaymentsService],
+  imports: [SubscriptionLifecycleModule],
+  controllers: [PaymentsController, AdminPaymentsController],
+  providers: [PaymentsService, PaymentProviderRegistry, SandboxPaymentProvider],
+  exports: [PaymentsService, PaymentProviderRegistry],
 })
 export class PaymentsModule {}

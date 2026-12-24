@@ -1,11 +1,27 @@
-node_modules/
-dist/
-coverage/
+# Secrets and machine-local config
 .env
 .env.*
 !.env.example
-*.log
+**/config/dev.json
+**/config/prod.json
+**/android/local.properties
+**/android/key.properties
+**/ios/Flutter/Secrets.xcconfig
+*.jks
+*.keystore
+
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+apps/backend/src/generated/
+
+# OS / editors
 .DS_Store
 .idea/
 .vscode/
-apps/backend/src/generated/
+*.swp
+
+# Logs
+*.log
